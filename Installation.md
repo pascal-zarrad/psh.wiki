@@ -13,7 +13,8 @@ Short explaination what the following command does:
 * It will execute the `install.sh` script
 * The installer will guide you through the standard installation process
 
-Copy this command and execute it to install psh:
+Copy this command and execute it to quickly install psh:
 ```
 sudo apt update && sudo apt upgrade && sudo apt install git && git clone https://github.com/pascal-zarrad/psh.git && cd psh && chmod +x install.sh && ./install.sh
 ```
+If you want further information about the installation, read the full guide.
