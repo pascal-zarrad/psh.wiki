@@ -9,4 +9,4 @@ To make customizations even easier, psh has a template system that allows the im
 ## Use of this wiki
 
 The use of this wiki is to provide a documentation on how to use and configure psh.
-If you want to contribute, follow the [CONTRIBUTING.md](https://github.com/pascal-zarrad/psh/blob/master/CONTRIBUTING.md) to get all information to get started.
+If you want to contribute, follow the [CONTRIBUTING.md](https://github.com/pascal-zarrad/psh/blob/master/CONTRIBUTING.md) to gather all information to get started.
