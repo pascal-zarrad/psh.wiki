@@ -22,7 +22,7 @@ If you want further information about the installation, read the full guide.
 ## Normal installation
 The normal installation process is using the same commands as the quick install, but with further explaination.
 
-### Install git
+#### Install git
 Use the following concatenated command to ensure that git is installed.
 ```
 sudo apt update && sudo apt upgrade && sudo apt install git
@@ -34,17 +34,32 @@ Now clone this repository to collect all required installation files.
 ```
 git clone https://github.com/pascal-zarrad/psh.git
 ```
+Cloning the repository will download all files of the project that you need to use psh.
 
-#### Go into folder & fix permissions
-Now go into the cloned folder and make the install.sh executable.
+#### Go into the created folder
+After cloning psh, you will find a `psh` folder. Switch your current working directory to it.
 ```
-cd psh && chmod +x install.sh
+cd psh
 ```
+From here you are able to customize psh. You can create custom user [templates](https://github.com/pascal-zarrad/psh/wiki/Templates) to load zshrc-snippets, or create entire [plugins](https://github.com/pascal-zarrad/psh/wiki/Updating) with a more complex logic, to generate content for your `.zshrc`.
+
+#### Make the installer executable
+Usually, after cloning the repository, the installer script is not executable. You have to make it executable by using `chmod`.
+´´´
+chmod +x install.sh
+´´´
 
 #### Finally, install
-Now execute the install script.
+Now execute the install script. The instalation script will guide you through the installation. Prepare your `sudo` password and agree that you want to configure zsh using psh. 
 ```
 ./install.sh
 ```
+In conclusion, this is the entire installation of psh. If you accepted, that zsh should be set as your default shell, it will be used after you re-login.
+
+If you want to manually switch to zsh, simply use the `zsh` command from your current shell.
+
 ## A note on the Windows subsystem for Linux
 The Windows subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
+
+## Updating
+Please refer to [updating](https://github.com/pascal-zarrad/psh/wiki/Updating), if you want to update psh.
