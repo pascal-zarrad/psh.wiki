@@ -20,6 +20,28 @@ sudo apt update && sudo apt upgrade && sudo apt install git && git clone https:/
 If you want further information about the installation, read the full guide.
 
 ## Normal installation
+The normal installation process is using the same commands as the quick install, but with further explaination.
+Use the following concatenated command to ensure that git is installed.
+```
+sudo apt update && sudo apt upgrade && sudo apt install git
+```
 
+#### Clone this repo
+Now clone this repository to collect all required installation files.
+```
+git clone https://github.com/pascal-zarrad/psh.git
+```
+
+#### Go into folder & fix permissions
+Now go into the cloned folder and make the install.sh executable.
+```
+cd psh && chmod +x install.sh
+```
+
+#### Finally, install
+Now execute the install script.
+```
+./install.sh
+```
 ## A note on the Windows subsystem for Linux
 The Windows subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
