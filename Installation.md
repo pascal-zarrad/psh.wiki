@@ -21,5 +21,5 @@ If you want further information about the installation, read the full guide.
 
 ## Normal installation
 
-## A note on the Windows Subsystem for Linux
-The Windows Subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
+## A note on the Windows subsystem for Linux
+The Windows subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
