@@ -5,9 +5,9 @@ As every piece of software, even psh as a collection of shellscripts can get upd
 The process of applying updates is (normaly) as simple as installing psh. You just have to  pull the latest changes from GitHub. Please take care of the "Updating a fork" section, if you forked psh to apply own customizations.
 
 This is done by changing your current working directory to psh's installation directory using `cd`. Then you simply have to use the following command:
-´´´
+```
 git pull
-´´´
+```
 This will check for changes on the remote repository, and download them if there are any. If you don't edit files, that are shipped psh, this should not end up in conflicts. If it does, you have to solve them. Take a look at the [git documentation](https://git-scm.com/docs/git-pull) on how to solve conflicts on pull.
 
 ## Update a fork
