@@ -21,10 +21,13 @@ If you want further information about the installation, read the full guide.
 
 ## Normal installation
 The normal installation process is using the same commands as the quick install, but with further explaination.
+
+### Install git
 Use the following concatenated command to ensure that git is installed.
 ```
 sudo apt update && sudo apt upgrade && sudo apt install git
 ```
+This gathers the newest information, upgrades existing packages and installs git. Git is a version control system that is used to download psh. It is also used to keep it up to date. Git should be known to the most software developers and Linux users out there, if not check [this ](https://git-scm.com/) link.
 
 #### Clone this repo
 Now clone this repository to collect all required installation files.
