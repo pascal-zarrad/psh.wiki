@@ -2,6 +2,9 @@ Plugins are the opposite of [templates](https://github.com/pascal-zarrad/psh/wik
 
 For example, plugins are used by psh to apply all the antigen plugins. Also as powerline-fonts is not usable on the Windows Subsystem for Linux without installing it manually, they are used to determine if the fallback theme should be used to bypass that problem.
 
+### Creating a plugin
+
+
 ## API
 psh comes with some API methods to simplify the creation of plugins. All custom functions/commands can be found in the below table.
 
