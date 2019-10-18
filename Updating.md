@@ -1,6 +1,6 @@
 As every piece of software, even psh as a collection of shellscripts can get updates from time to time. It is recommended to check for updates if your last execution of psh is some time ago. The update process utilizes git.
 
-## Updating
+## Updating psh
 
 The process of applying updates is (normally) as simple as installing psh. You just have to  pull the latest changes from GitHub. Please take care of the "Updating a fork" section, if you forked psh to apply own customizations.
 
