@@ -6,7 +6,7 @@
 
 [Installation](https://github.com/pascal-zarrad/psh/wiki/Installation)
 
-[Updating](https://github.com/pascal-zarrad/psh/wiki/Installation)
+[Updating](https://github.com/pascal-zarrad/psh/wiki/Updating)
 
 ## Customization
 
