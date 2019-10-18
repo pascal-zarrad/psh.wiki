@@ -1,0 +1,1 @@
+psh - a `.zshrc` generation tool that can be customized to fit your needs. Created with ❤️ by its contributors.
