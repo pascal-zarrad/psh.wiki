@@ -1,4 +1,4 @@
-# [PSH Wiki](https://github.com/pascal-zarrad/psh/wiki)
+# [Home](https://github.com/pascal-zarrad/psh/wiki)
 
 ## Using PSH
 
