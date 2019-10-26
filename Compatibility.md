@@ -16,4 +16,5 @@ Though this tool is written using shellscripts that are designed for bash, this 
 ## Tested on
 * Ubuntu 18.04
 * Ubuntu 18.04 (Windows Subsystem for Linux v1)
+* Ubuntu 18.04 (Windows Subsystem for Linux v2)
 * Debian 9
