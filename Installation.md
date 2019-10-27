@@ -64,10 +64,11 @@ The Windows subsystem for Linux (WSL 1) has by default some permission issues wh
 ## Available arguments
 The following arguments can be passed to the `install.sh`:
 
-| Argument              | Function                                  |
-| --------------------- | ----------------------------------------- |
-| `--help`              | Print a list with all available arguments |
-| `--disable-templates` | Disable the template engine               |
+| Argument              | Function                                        |
+| --------------------- | ----------------------------------------------- |
+| `--help`              | Print a list with all available arguments       |
+| `--disable-templates` | Disable the template engine during installation |
+| `--disable-plugins`   | Disable the plugin system during installation   |
 
 ## Updating
 Please refer to [updating](https://github.com/pascal-zarrad/psh/wiki/Updating), if you want to update psh.
