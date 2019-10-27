@@ -29,5 +29,6 @@ psh comes with some API methods to simplify the creation of plugins. All custom 
 
 | Command              | Function                                      |
 |:---------------------|-----------------------------------------------|
+| write_zshrc          | Write some content to the `.zshrc`            |
 | apply_antigen_bundle | Add an antigen bundle to load to the `.zshrc` |
 | apply_antigen_theme  | Add a theme loaded by antigen to the `.zshrc` |
