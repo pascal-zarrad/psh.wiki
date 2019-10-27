@@ -42,6 +42,6 @@ psh is not a shell nor any plugin for zsh - it is a tool that is used to simplif
  * Agnoster
  * Bira (Fallback for Windows Subsystem for Linux)
 
-_When a plugin or theme does not have a link, it is being shipped with oh-my-zsh._
+_When a plugin, bundle or theme does not have a link, it is being shipped with oh-my-zsh._
 
 **Thanks to all people of the open source community that make this project possible! ❤️**
