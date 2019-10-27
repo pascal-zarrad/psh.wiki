@@ -61,5 +61,13 @@ If you want to manually switch to zsh, simply use the `zsh` command from your cu
 ## A note on the Windows subsystem for Linux
 The Windows subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
 
+## Available arguments
+The following arguments can be passed to the `install.sh`:
+
+| Argument              | Function                                  |
+| --------------------- | ----------------------------------------- |
+| `--help`              | Print a list with all available arguments |
+| `--disable-templates` | Disable the template engine               |
+
 ## Updating
 Please refer to [updating](https://github.com/pascal-zarrad/psh/wiki/Updating), if you want to update psh.
