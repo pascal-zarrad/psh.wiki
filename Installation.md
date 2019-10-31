@@ -1,4 +1,4 @@
-As psh was initially build as a simple install script for zsh, the focus lays on an easy installation process - while still being powerfull enough to generate huge and personalized .zshrc's. While the installation process is straight forward . only Linux distributions that ship with `apt` as package manager are currently compatible.
+As psh was initially build as a simple install script for zsh, the focus lays on an easy installation process - while still being powerfull enough to generate huge and personalized .zshrc's. While the installation process is straight forward . only Linux distributions that ship with `apt` as package manager are currently compatible. You can also run the script in the unattended mode, which will accept any yes/no dialogs during installation. Till psh is multi-user ready, you will still need to enter the account's password, but once the feature is implemented you can simply run the script as root to remove all prompts.
 
 ## Quick install
 The quick install is a great choice with you don't have many time for the installation. Just check if your system is compatible with psh and run the below command. _If you have an fork of psh, replace the GitHub repository URL with the one of your repository!_
@@ -69,6 +69,7 @@ The following arguments can be passed to the `install.sh`:
 | `--help`              | Print a list with all available arguments       |
 | `--disable-templates` | Disable the template engine during installation |
 | `--disable-plugins`   | Disable the plugin system during installation   |
+| `--unattended`        | Run an installation without any yes/no dialogs. |
 
 ## Updating
 Please refer to [updating](https://github.com/pascal-zarrad/psh/wiki/Updating), if you want to update psh.
