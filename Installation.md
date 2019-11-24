@@ -1,4 +1,4 @@
-As psh was initially build as a simple install script for zsh, the focus lays on an easy installation process - while still being powerfull enough to generate huge and personalized .zshrc's. While the installation process is straight forward . only Linux distributions that ship with `apt` as package manager are currently compatible. You can also run the script in the unattended mode, which will accept any yes/no dialogs during installation. Till psh is multi-user ready, you will still need to enter the account's password, but once the feature is implemented you can simply run the script as root to remove all prompts.
+As psh was initially build as a simple install script for zsh, the focus lays on an easy installation process - while still being powerfull enough to generate huge and personalized .zshrc's. While the installation process is straight forward . only Linux distributions that ship with `apt` as package manager are currently compatible. You can run the script in an unattended mode when using a specific parameter. You can also specify a specific user for which psh will be installed when running the script as root. If you run the script as root, specify a specific user and use `--unattended`, you can use psh in an automated install script.
 
 ## Quick install
 The quick install is a great choice with you don't have many time for the installation. Just check if your system is compatible with psh and run the below command. _If you have an fork of psh, replace the GitHub repository URL with the one of your repository!_
@@ -66,6 +66,7 @@ The following arguments can be passed to the `install.sh`:
 
 | Argument              | Function                                        |
 | --------------------- | ----------------------------------------------- |
+| [USER]                | The name of a user on the system.               |
 | `--help`              | Print a list with all available arguments       |
 | `--disable-templates` | Disable the template engine during installation |
 | `--disable-plugins`   | Disable the plugin system during installation   |
