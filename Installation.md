@@ -45,9 +45,9 @@ From here you are able to customize psh. You can create custom user [templates](
 
 #### Make the installer executable
 Usually, after cloning the repository, the installer script is not executable. You have to make it executable by using `chmod`.
-´´´
+```
 chmod +x install.sh
-´´´
+```
 
 #### Finally, install
 Now execute the install script. The instalation script will guide you through the installation. Prepare your `sudo` password and agree that you want to configure zsh using psh. 
