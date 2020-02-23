@@ -25,7 +25,7 @@ apply_antigen_bundle "bundler"
 For example, the plugin that adds extensions that are useful for working with NodeJS.
 
 ## API
-psh comes with some API methods to simplify the creation of plugins. All custom functions/commands can be found in the below table.
+psh comes with some API functions to simplify the creation of plugins. All custom functions/commands can be found in the below table.
 
 | Command              | Function                                      |
 |:---------------------|-----------------------------------------------|
