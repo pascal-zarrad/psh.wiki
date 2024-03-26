@@ -22,6 +22,8 @@ psh is not a shell nor any plugin for zsh - it is a tool that is used to simplif
 * command-not-found
 * common-aliases
 * composer
+* copybuffer
+* copyfile
 * copypath
 * ctop
 * direnv
