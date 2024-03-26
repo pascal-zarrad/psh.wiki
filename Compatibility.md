@@ -24,4 +24,4 @@ Though this tool is written using shellscripts that are designed for bash/zsh, t
 Please check the above list of Linux distributions and notes regarding compatibility.
 
 ## macOS
-macOS support is currently planned and in development.
+macOS is supported starting with version 2.0.0 of psh. However, support is experimental and may cause more problems than you encounter when using psh with native Linux.
