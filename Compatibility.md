@@ -1,5 +1,5 @@
 ## Linux
-To run psh you need a Linux-based system that is compatible with zsh. In addition, currently only Debian based systems (Systems that support apt & dpkg) are supported.
+To run psh you need a Linux-based system that is compatible with zsh and its dependencies.
 
 The following requirements **should** be met to use psh:
 * zsh is supported by your distribution
@@ -14,12 +14,14 @@ You should be able to install psh on the following distributions without issues:
  * Debian
  * PopOs!
 
-Most things used by psh are available on a wide-range of versions of these distributions. This is why no specific version numbers have been added to the list above. You can always assume that the newest psh version is supported on current newest distribution version at time of the psh release.
+Most things used by psh are available on a wide-range of versions of these distributions. This is why no specific version numbers have been added to the list above. psh is only tested on the current lastest release of the above distributions before release.
+
+As always with new tools, it is recommended to check compatibility in a virtual machine before installing psh on your day to day work machine.
 
 ## Windows
-Though this tool is written using shellscripts that are designed for bash, this does not mean that Windows is not supported. If you have enabled the Windows Subsystem for Linux you're ready to go! The installation procedure is simillar to the one on native Linux. Please use **WSL2** when using psh.
+Though this tool is written using shellscripts that are designed for bash/zsh, this does not mean that Windows is not supported. If you have enabled the Windows Subsystem for Linux you're ready to go! The installation procedure is simillar to the one on native Linux. Please use **WSL2** when using psh.
 
-Please check the above list of Linux distributions. psh should run in the WSL2 on the same distributions without issues as when running them native.
+Please check the above list of Linux distributions and notes regarding compatibility.
 
 ## macOS
 macOS support is currently planned and in development.
