@@ -67,7 +67,6 @@ The following arguments can be passed to the `install.sh`:
 
 | Argument              | Function                                        |
 | --------------------- | ----------------------------------------------- |
-| [USER]                | User that will receive psh (Requires root)      |
 | `--help`              | Print a list with all available arguments       |
 | `--disable-templates` | Disable the template engine during installation |
 | `--disable-plugins`   | Disable the plugin system during installation   |
