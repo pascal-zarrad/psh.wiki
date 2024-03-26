@@ -62,6 +62,7 @@ Now execute the install script. The instalation script will guide you through th
 In conclusion, this is the entire installation of psh. If you accepted, that zsh should be set as your default shell, it will be used after you re-login.
 
 If you want to manually switch to zsh, simply use the `zsh` command from your current shell.
+
 ## Available arguments
 The following arguments can be passed to the `install.sh`:
 
