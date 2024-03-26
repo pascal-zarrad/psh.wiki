@@ -27,11 +27,12 @@ If you want further information about the installation, read the full guide.
 The normal installation process is using the same commands as the quick install, but with further explaination.
 
 #### Install git
-Use the following concatenated command to ensure that git is installed.
-```
-sudo apt update && sudo apt upgrade && sudo apt install git
-```
-This gathers the newest information, upgrades existing packages and installs git. Git is a version control system that is used to download psh. It is also used to keep it up to date. Git should be known to the most software developers and Linux users out there, if not check [this ](https://git-scm.com/) link.
+The recommended way to download psh is git. This allows you to update your local psh
+source with a single command.
+
+Git should be known to the most software developers and Linux users out there, if not check [this](https://git-scm.com/) link.
+
+Please install git according to the official git documentation.
 
 #### Clone this repo
 Now clone this repository to collect all required installation files.
@@ -61,10 +62,6 @@ Now execute the install script. The instalation script will guide you through th
 In conclusion, this is the entire installation of psh. If you accepted, that zsh should be set as your default shell, it will be used after you re-login.
 
 If you want to manually switch to zsh, simply use the `zsh` command from your current shell.
-
-## A note on the Windows subsystem for Linux
-The Windows subsystem for Linux (WSL 1) has by default some permission issues when used with git. After launching zsh for the first time, you will encounter an warning from `compinit`, simply accept it and run the `fix-wsl.sh`. This script will fix the permissions of all antigen bundles located at `~/.antigen/`.
-
 ## Available arguments
 The following arguments can be passed to the `install.sh`:
 
