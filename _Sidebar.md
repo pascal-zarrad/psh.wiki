@@ -10,9 +10,9 @@
 
 ## Customization
 
-[Templates](https://github.com/pascal-zarrad/psh/wiki/Templates)
-
 [Plugins](https://github.com/pascal-zarrad/psh/wiki/Plugins)
+
+[Templates](https://github.com/pascal-zarrad/psh/wiki/Templates)
 
 ## Other
 
