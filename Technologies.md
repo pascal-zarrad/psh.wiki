@@ -1,7 +1,7 @@
 psh is not a shell nor any plugin for zsh - it is a tool that is used to simplify the installation of zsh and customize it as easy as possible. To reach that goal, psh brings many open source projects together.
 
 **Framework and package management:**
-* [zplug](https://github.com/zplug/zplug)
+* [Antidote](https://github.com/mattmc3/antidote)
 * [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 
 **Plugins:**
