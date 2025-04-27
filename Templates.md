@@ -19,6 +19,6 @@ The following types are available for the position of templates in the templates
 
 | Type                                | Position                                                                     |
 |:------------------------------------|:-----------------------------------------------------------------------------|
-| START                               | Placed directly after the generated header, but before zplug is being loaded |
+| START                               | Placed directly after the generated header, but before Antidote is being loaded |
 | BETWEEN_ANTIDOTE_SOURCE_AND_PLUGINS | Placed after Antidote has been sourced, but before plugins are loaded        |
 | END                                 | Placed at the end of the the `.zshrc`                                        |
