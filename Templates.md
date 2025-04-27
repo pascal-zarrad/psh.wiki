@@ -17,10 +17,8 @@ alias test=ps aux | grep java
 ## Template positions
 The following types are available for the position of templates in the templates directive:
 
-| Type                               | Position                                                                          |
-|:-----------------------------------|:----------------------------------------------------------------------------------|
-| START                              | Placed directly after the generated header, but before zplug is being loaded    |
-| BETWEEN_ZPLUG_AND_OH_MY_ZSH      | Placed between after zplug has been loaded, but before oh-my-zsh is added       |
-| BETWEEN_OH_MY_ZSH_AND_PLUGINS      | Placed after oh-my-zsh has been applied, but before the plugins are added         |
-| AFTER_PLUGINS_BEFORE_ZPLUG_APPLY | Placed afte the plugins have been added, but before zplug's changes are applied |
-| END                                | Placed at the end of the the `.zshrc`                                             |
+| Type                                | Position                                                                     |
+|:------------------------------------|:-----------------------------------------------------------------------------|
+| START                               | Placed directly after the generated header, but before zplug is being loaded |
+| BETWEEN_ANTIDOTE_SOURCE_AND_PLUGINS | Placed after Antidote has been sourced, but before plugins are loaded        |
+| END                                 | Placed at the end of the the `.zshrc`                                        |
