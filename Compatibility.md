@@ -11,7 +11,7 @@ You should be able to install psh on the following distributions without issues:
  * Ubuntu
  * Debian
  * PopOs!
- + Arch/Manjaro/CachyOS have **experimental** support
+ * Arch/Manjaro/CachyOS have **experimental** support
 
 Most things used by psh are available on a wide-range of versions of these distributions. This is why no specific version numbers have been added to the list above. psh is only tested on the current lastest release of the above distributions before release.
 
